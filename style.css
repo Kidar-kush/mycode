@@ -1,0 +1,25 @@
+p {
+    font-size: 20px;
+    color: black;
+}
+
+body {
+    color: rgb(58, 53, 53);
+    background-color: papayawhip;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1 {
+    color: rgb(87, 99, 111);
+}
+
+br {
+    color: black;
+}
+button{
+    color: red;
+    font-style: italic;
+}
+address{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
